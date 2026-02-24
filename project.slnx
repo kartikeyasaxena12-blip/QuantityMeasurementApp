@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="QuantityMeasurementApp.test/QuantityMeasurementApp.test.csproj" />
+  <Project Path="QuantityMeasurementApp/QuantityMeasurementApp.csproj" />
+</Solution>
