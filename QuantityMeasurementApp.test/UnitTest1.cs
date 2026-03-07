@@ -1,0 +1,79 @@
+﻿using NUnit.Framework;
+using QuantityMeasurementApp.Model;
+
+namespace QuantityMeasurementApp.Tests
+{
+    [TestFixture]
+    public class QuantityMeasurementAppTest
+    {
+        [Test]
+        public void testEquality_FeetToFeet_SameValue()
+        {
+            var q1 = new QuantityLength(1.0, LengthUnit.Feet);
+            var q2 = new QuantityLength(1.0, LengthUnit.Feet);
+
+            Assert.That(q1, Is.EqualTo(q2));
+        }
+
+        [Test]
+        public void testEquality_InchToInch_SameValue()
+        {
+            var q1 = new QuantityLength(1.0, LengthUnit.Inch);
+            var q2 = new QuantityLength(1.0, LengthUnit.Inch);
+
+            Assert.That(q1, Is.EqualTo(q2));
+        }
+
+        [Test]
+        public void testEquality_FeetToInch_EquivalentValue()
+        {
+            var q1 = new QuantityLength(1.0, LengthUnit.Feet);
+            var q2 = new QuantityLength(12.0, LengthUnit.Inch);
+
+            Assert.That(q1, Is.EqualTo(q2));
+        }
+
+        [Test]
+        public void testEquality_InchToFeet_EquivalentValue()
+        {
+            var q1 = new QuantityLength(12.0, LengthUnit.Inch);
+            var q2 = new QuantityLength(1.0, LengthUnit.Feet);
+
+            Assert.That(q1, Is.EqualTo(q2));
+        }
+
+        [Test]
+        public void testEquality_FeetToFeet_DifferentValue()
+        {
+            var q1 = new QuantityLength(1.0, LengthUnit.Feet);
+            var q2 = new QuantityLength(2.0, LengthUnit.Feet);
+
+            Assert.That(q1, Is.Not.EqualTo(q2));
+        }
+
+        [Test]
+        public void testEquality_InchToInch_DifferentValue()
+        {
+            var q1 = new QuantityLength(1.0, LengthUnit.Inch);
+            var q2 = new QuantityLength(2.0, LengthUnit.Inch);
+
+            Assert.That(q1, Is.Not.EqualTo(q2));
+        }
+
+        [Test]
+        public void testEquality_SameReference()
+        {
+            var q1 = new QuantityLength(1.0, LengthUnit.Feet);
+
+            Assert.That(q1, Is.SameAs(q1));
+        }
+
+        [Test]
+        public void testEquality_NullComparison()
+        {
+            var q1 = new QuantityLength(1.0, LengthUnit.Feet);
+
+            Assert.That(q1, Is.Not.EqualTo(null));
+        }
+    }
+}
