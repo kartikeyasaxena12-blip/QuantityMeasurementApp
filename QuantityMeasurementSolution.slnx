@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="QuantityMeasurementApp/QuantityMeasurementApp.csproj" />
+  <Project Path="QuantityMeasurementBusinessLayer/QuantityMeasurementBusinessLayer.csproj" />
+  <Project Path="QuantityMeasurementModelLayer/QuantityMeasurementModelLayer.csproj" />
+  <Project Path="QuantityMeasurementRepoLayer/QuantityMeasurementRepoLayer.csproj" />
+</Solution>

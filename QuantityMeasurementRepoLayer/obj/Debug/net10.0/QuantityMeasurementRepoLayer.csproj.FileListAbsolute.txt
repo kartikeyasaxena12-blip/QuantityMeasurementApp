@@ -1,0 +1,15 @@
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementRepoLayer\bin\Debug\net10.0\QuantityMeasurementRepoLayer.deps.json
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementRepoLayer\bin\Debug\net10.0\QuantityMeasurementRepoLayer.dll
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementRepoLayer\bin\Debug\net10.0\QuantityMeasurementRepoLayer.pdb
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementRepoLayer\bin\Debug\net10.0\QuantityMeasurementModelLayer.dll
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementRepoLayer\bin\Debug\net10.0\QuantityMeasurementModelLayer.pdb
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementRepoLayer\obj\Debug\net10.0\QuantityMeasurementRepoLayer.csproj.AssemblyReference.cache
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementRepoLayer\obj\Debug\net10.0\QuantityMeasurementRepoLayer.GeneratedMSBuildEditorConfig.editorconfig
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementRepoLayer\obj\Debug\net10.0\QuantityMeasurementRepoLayer.AssemblyInfoInputs.cache
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementRepoLayer\obj\Debug\net10.0\QuantityMeasurementRepoLayer.AssemblyInfo.cs
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementRepoLayer\obj\Debug\net10.0\QuantityMeasurementRepoLayer.csproj.CoreCompileInputs.cache
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementRepoLayer\obj\Debug\net10.0\Quantity.2FC1C51C.Up2Date
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementRepoLayer\obj\Debug\net10.0\QuantityMeasurementRepoLayer.dll
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementRepoLayer\obj\Debug\net10.0\refint\QuantityMeasurementRepoLayer.dll
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementRepoLayer\obj\Debug\net10.0\QuantityMeasurementRepoLayer.pdb
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementRepoLayer\obj\Debug\net10.0\ref\QuantityMeasurementRepoLayer.dll

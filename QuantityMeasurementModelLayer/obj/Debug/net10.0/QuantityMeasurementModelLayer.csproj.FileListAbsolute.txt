@@ -1,0 +1,11 @@
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementModelLayer\bin\Debug\net10.0\QuantityMeasurementModelLayer.deps.json
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementModelLayer\bin\Debug\net10.0\QuantityMeasurementModelLayer.dll
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementModelLayer\bin\Debug\net10.0\QuantityMeasurementModelLayer.pdb
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementModelLayer\obj\Debug\net10.0\QuantityMeasurementModelLayer.GeneratedMSBuildEditorConfig.editorconfig
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementModelLayer\obj\Debug\net10.0\QuantityMeasurementModelLayer.AssemblyInfoInputs.cache
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementModelLayer\obj\Debug\net10.0\QuantityMeasurementModelLayer.AssemblyInfo.cs
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementModelLayer\obj\Debug\net10.0\QuantityMeasurementModelLayer.csproj.CoreCompileInputs.cache
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementModelLayer\obj\Debug\net10.0\QuantityMeasurementModelLayer.dll
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementModelLayer\obj\Debug\net10.0\refint\QuantityMeasurementModelLayer.dll
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementModelLayer\obj\Debug\net10.0\QuantityMeasurementModelLayer.pdb
+G:\uc15\QuantityMeasurementSolution\QuantityMeasurementModelLayer\obj\Debug\net10.0\ref\QuantityMeasurementModelLayer.dll
